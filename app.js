@@ -14,7 +14,8 @@ app.post("/createStudent", (req, res) => {
 
   const newStudent = {
     id: Date.now().toString(),
-    name,
+    firstName,
+    lastName,
     age,
     grade,
     paidSchoolFees: false,
